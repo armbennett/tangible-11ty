@@ -417,8 +417,8 @@ export default class Tangible {
 		}
         letter = values[letter];
         
-        //console.log(ang);
-        //console.log(letter);
+        console.log(ang);
+        console.log(letter);
         return letter;
     }
 
